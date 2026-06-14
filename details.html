@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Selected Course Details</h1>
+
+<div id="courseDetails"></div>
+
+<script>
+
+let course = localStorage.getItem("selectedCourse");
+let details = "";
+
+if(course === "Web Designing"){
+    details = `
+    <h2>Web Designing</h2>
+    <p>Duration: 3 Months</p>
+    <p>Fees: ₹10,000</p>
+    <p>HTML, CSS, JavaScript</p>
+    `;
+}
+else if(course === "UI/UX Designer"){
+    details = `
+    <h2>UI/UX Designer</h2>
+    <p>Duration: 4 Months</p>
+    <p>Fees: ₹15,000</p>
+    <p>Figma, Adobe XD, Prototyping</p>
+    `;
+}
+else if(course === "Full Stack Developer Java"){
+    details = `
+    <h2>Full Stack Developer Java</h2>
+    <p>Duration: 6 Months</p>
+    <p>Fees: ₹25,000</p>
+    <p>HTML, CSS, JS, Java, MySQL</p>
+    `;
+}
+else if(course === "MERN Stack Developer"){
+    details = `
+    <h2>MERN Stack Developer</h2>
+    <p>Duration: 6 Months</p>
+    <p>Fees: ₹30,000</p>
+    <p>MongoDB, Express, React, Node</p>
+    `;
+}
+else if(course === "MEAN Stack Developer"){
+    details = `
+    <h2>MEAN Stack Developer</h2>
+    <p>Duration: 6 Months</p>
+    <p>Fees: ₹30,000</p>
+    <p>MongoDB, Express, Angular, Node</p>
+    `;
+}
+
+document.getElementById("courseDetails").innerHTML = details;
+
+</script>
+
+</body>
+</html>
